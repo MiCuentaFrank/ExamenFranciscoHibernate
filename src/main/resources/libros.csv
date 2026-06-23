@@ -1,0 +1,4 @@
+titulo;autor;isbn;anio_publicacion;genero;disponible
+Cien años de soledad;Gabriel García Márquez;978-0307474728;1967;Ficción;true
+1984;George Orwell;978-0451524935;1949;Distopía;true
+El principito;Antoine de Saint-Exupéry;978-0156012195;1943;Infantil;false
